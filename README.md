@@ -1,4 +1,3 @@
-# PWP_Real_World_Project
 # Satellite Cloud Removal Pipeline
 
 This project provides an automated, Python-based pipeline designed to remove clouds, atmospheric haze, and cloud shadows from satellite imagery. It leverages classical Computer Vision dehazing techniques combined with modern Deep Learning-based inpainting using LaMa (Resolution-robust Large Mask Inpainting).
