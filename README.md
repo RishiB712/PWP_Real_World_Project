@@ -14,7 +14,7 @@ This project provides an automated, Python-based pipeline designed to remove clo
 3. **Inpainting**: Fast inpainting utilizing LaMa on the identified masks, blended softly back onto the dehazed base using a Gaussian-blurred alpha-mask.
 
 ## Installation
-Install all necessary dependencies by running:
+Install all necessary dependencies by running :
 ```bash
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 pip install opencv-python pillow numpy fire
